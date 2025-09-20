@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PALLAB Kumar Gorain — Advocate</title>
+  <meta name="description" content="PALLAB Kumar Gorain — Advocate. Court work: Purulia (WB). Law student at Imamul Hai Khan Law College, Bokaro." />
+
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#98a0b3; --accent:#e6b800;
+      --glass: rgba(255,255,255,0.04);
+      --maxw:1100px;
+      --radius:14px;
+      --shadow: 0 8px 30px rgba(2,6,23,0.6);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Segoe UI Mono", monospace;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:
+        radial-gradient(1200px 600px at 10% 10%, rgba(230,184,0,0.05), transparent 6%),
+        radial-gradient(900px 500px at 90% 90%, rgba(96,165,250,0.03), transparent 6%),
+        linear-gradient(180deg, #07101a 0%, #071620 40%, #081025 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:var(--maxw);
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:18px;
+      box-shadow:var(--shadow);
+      padding:28px;
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:24px;
+      align-items:start;
+      min-height:72vh;
+    }
+
+    /* Left column */
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:8px;
+    }
+    .logo{
+      width:72px; height:72px;
+      border-radius:12px;
+      background:linear-gradient(135deg, rgba(230,184,0,0.12), rgba(96,165,250,0.06));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-shrink:0;
+      border:1px solid rgba(255,255,255,0.03);
+      box-shadow: 0 4px 18px rgba(2,6,23,0.6);
+    }
+    .logo svg{width:44px; height:44px}
+
+    h1{font-size:1.6rem; margin:0 0 6px 0}
+    .sub{color:var(--muted); margin:0 0 18px 0}
+
+    .hero{
+      display:block;
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);
+      padding:20px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    .badge{
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+      padding:6px 10px;
+      border-radius:999px;
+      background:var(--glass);
+      color:var(--muted);
+      font-weight:600;
+      font-size:0.85rem;
+      margin-bottom:14px;
+      width:fit-content;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    .two{
+      display:flex;
+      gap:16px;
+      align-items:flex-start;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));
+      padding:14px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.02);
+      box-shadow: 0 6px 20px rgba(2,6,23,0.45);
+    }
+
+    .stat{
+      min-width:120px;
+    }
+    .stat h3{margin:0;font-size:1.1rem}
+    .stat p{margin:6px 0 0 0;color:var(--muted);font-size:0.92rem}
+
+    .about{margin-top:16px; color:var(--muted); line-height:1.6; font-size:0.98rem}
+
+    /* Right column (contact + quick facts) */
+    aside{
+      position:relative;
+      top:0;
+    }
+    .contact{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:18px;
+      border-radius:12px;
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    label{font-size:0.85rem;color:var(--muted)}
+    input[type="text"], input[type="email"], textarea{
+      width:100%;
+      background:transparent;
+      border:1px solid rgba(255,255,255,0.04);
+      padding:10px 12px;
+      border-radius:10px;
+      color:inherit;
+      resize:vertical;
+      min-height:40px;
+    }
+    button.primary{
+      padding:10px 14px;
+      border-radius:10px;
+      border:0;
+      cursor:pointer;
+      background:linear-gradient(90deg,var(--accent), #f0c56b);
+      color:#07101a;
+      font-weight:700;
+      box-shadow: 0 6px 18px rgba(230,184,0,0.12);
+    }
+
+    .meta{
+      display:flex;
+      gap:12px;
+      flex-direction:column;
+      margin-top:16px;
+      color:var(--muted);
+      font-size:0.95rem;
+    }
+    .meta a{color:var(--accent); text-decoration:none; font-weight:600}
+
+    /* small */
+    .small{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      justify-content:space-between;
+      margin-top:10px;
+    }
+    .chip{padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);color:var(--muted);font-weight:600}
+
+    footer{
+      margin-top:20px;
+      color:var(--muted);
+      text-align:center;
+      font-size:0.9rem;
+    }
+
+    /* responsive */
+    @media (max-width:980px){
+      .wrap{grid-template-columns:1fr; padding:20px}
+      aside{order:2}
+    }
+
+    /* subtle animated courthouse SVG backdrop */
+    .courthouse{
+      margin-top:16px;
+      border-radius:10px;
+      overflow:hidden;
+      background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);
+      border:1px solid rgba(255,255,255,0.02);
+      padding:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .courthouse svg{max-width:100%;height:auto;opacity:0.95; filter: drop-shadow(0 6px 20px rgba(0,0,0,0.5));}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main" aria-labelledby="site-title">
+    <section>
+      <header>
+        <div class="logo" aria-hidden="true">
+          <!-- Simple scales-of-justice monogram -->
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="0" y="0" width="64" height="64" rx="12" fill="none"/>
+            <path d="M10 52h44" stroke="rgba(230,184,0,0.95)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M32 10v18" stroke="rgba(230,184,0,0.95)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M20 28h24" stroke="rgba(230,184,0,0.95)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M24 20c0 4-4 8-4 8" stroke="rgba(230,184,0,0.95)" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M40 20c0 4 4 8 4 8" stroke="rgba(230,184,0,0.95)" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1 id="site-title">PALLAB Kumar Gorain</h1>
+          <p class="sub">Law student • Advocate in Purulia, West Bengal • Imamul Hai Khan Law College, Bokaro</p>
+        </div>
+      </header>
+
+      <div class="hero card" role="region" aria-label="Intro">
+        <span class="badge">Advocacy • Civil & Criminal • Court Representation</span>
+
+        <div class="two" style="margin-top:8px">
+          <div class="stat">
+            <h3>Available for court appearances</h3>
+            <p>Purulia, West Bengal — Prompt, professional representation.</p>
+          </div>
+
+          <div class="stat">
+            <h3>Experience</h3>
+            <p>Practice & internships with local courts and legal aid clinics.</p>
+          </div>
+        </div>
+
+        <p class="about">
+          I help clients navigate civil and criminal matters with clear, practical advice and courtroom readiness. I combine modern legal understanding with careful preparation, and I’m available for case consultations, court representation, and research assistance.
+        </p>
+
+        <div class="courthouse" aria-hidden="false">
+          <!-- Decorative inline SVG: courthouse / judge column -->
+          <svg viewBox="0 0 640 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Court building illustration">
+            <rect width="640" height="200" fill="transparent"/>
+            <g transform="translate(40,20)">
+              <rect x="0" y="56" width="560" height="94" rx="8" fill="#07101a" stroke="rgba(255,255,255,0.02)"/>
+              <rect x="180" y="10" width="200" height="46" rx="6" fill="rgba(230,184,0,0.07)"/>
+              <!-- columns -->
+              <g fill="rgba(255,255,255,0.06)">
+                <rect x="40" y="60" width="18" height="82"></rect>
+                <rect x="80" y="60" width="18" height="82"></rect>
+                <rect x="120" y="60" width="18" height="82"></rect>
+                <rect x="200" y="60" width="18" height="82"></rect>
+                <rect x="240" y="60" width="18" height="82"></rect>
+                <rect x="280" y="60" width="18" height="82"></rect>
+                <rect x="320" y="60" width="18" height="82"></rect>
+                <rect x="360" y="60" width="18" height="82"></rect>
+                <rect x="440" y="60" width="18" height="82"></rect>
+                <rect x="480" y="60" width="18" height="82"></rect>
+              </g>
+              <text x="280" y="136" fill="rgba(255,255,255,0.06)" font-size="12" font-family="sans-serif">COURT / CHAMBER</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap">
+        <div class="card" style="flex:1;min-width:220px">
+          <h3 style="margin:0 0 8px 0">Education</h3>
+          <p style="margin:0;color:var(--muted)">Imamul Hai Khan Law College — Current law student</p>
+        </div>
+
+        <div class="card" style="min-width:220px">
+          <h3 style="margin:0 0 8px 0">Practice areas</h3>
+          <p style="margin:0;color:var(--muted)">Civil litigation, criminal defense, legal research, court representation.</p>
+        </div>
+      </div>
+
+      <footer aria-hidden="false">
+        <small>Site generated for quick publishing. Designed for clarity and fast loading.</small>
+      </footer>
+    </section>
+
+    <aside>
+      <div class="contact" role="region" aria-label="Contact">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <strong>Contact / Book a Consultation</strong>
+          <span class="chip">Quick</span>
+        </div>
+
+        <form id="contactForm" onsubmit="return handleSubmit(event)" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your full name" />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Case type, preferred contact time..." required></textarea>
+
+          <button class="primary" type="submit">Send (opens email)</button>
+        </form>
+
+        <div class="meta">
+          <div><strong>Email</strong><br /><a href="mailto:pallabgorain2@gmail.com">pallabgorain2@gmail.com</a></div>
+          <div><strong>Location</strong><br />Purulia, West Bengal</div>
+          <div><strong>College</strong><br />Imamul Hai Khan Law College, Bokaro</div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h4 style="margin:0 0 8px 0">Important links</h4>
+        <ul style="margin:0;padding-left:18px;color:var(--muted)">
+          <li><a href="#" onclick="copySite()" style="color:var(--accent);text-decoration:none">Copy site link</a></li>
+          <li><a href="#" onclick="downloadVCard()" style="color:var(--accent);text-decoration:none">Download vCard</a></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    // Simple contact: opens user's email client with prefilled content.
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      if(!name || !email || !msg){
+        alert('Please fill name, email and message.');
+        return false;
+      }
+      const subject = encodeURIComponent('Consultation request from ' + name);
+      const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + msg);
+      // mailto fallback - opens email client
+      window.location.href = 'mailto:pallabgorain2@gmail.com?subject=' + subject + '&body=' + body;
+      return false;
+    }
+
+    // copy the current page url (useful after Tiiny provides a url)
+    function copySite(){
+      try{
+        const u = window.location.href;
+        navigator.clipboard.writeText(u).then(()=> alert('Link copied: ' + u));
+      }catch(e){ alert('Copy not supported in this environment.'); }
+    }
+
+    // Create and download a simple vCard
+    function downloadVCard(){
+      const name = 'PALLAB Kumar Gorain';
+      const email = 'pallabgorain2@gmail.com';
+      const org = 'Imamul Hai Khan Law College';
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:' + name,
+        'ORG:' + org,
+        'EMAIL;TYPE=INTERNET:' + email,
+        'END:VCARD'
+      ].join('\\n');
+      const blob = new Blob([vcard], {type:'text/vcard'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'pallab-gorain.vcf';
+      document.body.appendChild(a); a.click();
+      a.remove(); URL.revokeObjectURL(url);
+    }
+
+    // small accessibility enhancement: focus first input on load
+    window.addEventListener('load', () => {
+      const name = document.getElementById('name');
+      if(name) name.focus();
+    });
+  </script>
+</body>
+</html>
